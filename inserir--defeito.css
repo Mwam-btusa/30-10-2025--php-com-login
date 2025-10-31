@@ -1,0 +1,116 @@
+/* Estilos Gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alinha no topo ou no centro, dependendo da altura */
+    min-height: 100vh;
+    padding-top: 50px; /* Espaço para o formulário não grudar no topo */
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px; /* Limita a largura do formulário */
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+/* Estilos do Formulário */
+form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="password"]:focus {
+    border-color: #007bff; /* Destaca o campo ativo */
+    outline: none;
+}
+
+/* Estilos dos Botões */
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.button-group a,
+.button-group button {
+    padding: 10px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-align: center;
+    flex-grow: 1; /* Distribui o espaço igualmente entre os botões */
+    margin: 0 5px; /* Espaçamento entre os botões */
+}
+
+/* Botão Principal (Cadastrar / Gravar) */
+.button-group button[type="submit"] {
+    background-color: #28a745; /* Verde */
+    color: white;
+    border: none;
+    flex-grow: 2; /* Faz o botão principal ser um pouco maior */
+}
+
+.button-group button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* Botão Voltar / Cancelar */
+.button-group a {
+    background-color: #6c757d; /* Cinza */
+    color: white;
+    border: 1px solid #6c757d;
+}
+
+.button-group a:hover {
+    background-color: #5a6268;
+}
+
+/* Ajuste para telas menores */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+        margin: 20px;
+    }
+    .button-group {
+        flex-direction: column;
+    }
+    .button-group a,
+    .button-group button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}

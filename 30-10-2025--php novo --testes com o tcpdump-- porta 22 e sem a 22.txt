@@ -1,0 +1,25 @@
+30-10-2025
+
+atividade da aula--php
+http://mw/CRUD_editado_php-main
+
+
+http://localhost/mw/CRUD_editado_php-main/inserir.php
+http://localhost/mw/CRUD_editado_php-main/
+
+
+currículo para a vaga de estagio
+
+aula teste com  tcpdump 
+
+foi o leitor que usamos para ver o arquivo pcap que foi gerado
+e analize deste
+
+https://apackets.com/pcaps/dns
+
+esta no meu e-mail 
+
+o lacerda me mandou . Eduardo lacerda
+
+
+aula do oscar
